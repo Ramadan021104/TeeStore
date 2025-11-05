@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>T-Shirt Store | Fashion Keren</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <h1 class="logo">Tee<span>Store</span></h1>
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#produk">Produk</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-text" data-aos="fade-up">
+        <h2>Tampil Gaya dengan Koleksi <span>T-Shirt</span> Terbaru!</h2>
+        <p>Simple, nyaman, dan stylish untuk segala aktivitasmu.</p>
+        <a href="#produk" class="btn">Belanja Sekarang</a>
+      </div>
+    </section>
+
+    <!-- Produk Section -->
+    <section id="produk" class="produk-section">
+      <h2 data-aos="fade-up">Koleksi Terbaru</h2>
+      <div class="produk-container">
+        <div
+          class="produk-card"
+          data-aos="fade-up"
+          data-aos-delay="100"
+          onclick="showModal(1)"
+        >
+          <img src="Produk 1.jpg" alt="T-shirt 1" />
+          <h3>Classic Black Angel</h3>
+          <p>Rp120.000</p>
+          <button>Tambah ke Keranjang</button>
+        </div>
+
+        <div
+          class="produk-card"
+          data-aos="fade-up"
+          data-aos-delay="200"
+          onclick="showModal(2)"
+        >
+          <img src="Produk 2.jpg" alt="T-shirt 2" />
+          <h3>Love Showoff Angel</h3>
+          <p>Rp135.000</p>
+          <button>Tambah ke Keranjang</button>
+        </div>
+
+        <div
+          class="produk-card"
+          data-aos="fade-up"
+          data-aos-delay="300"
+          onclick="showModal(3)"
+        >
+          <img src="Produk 3.jpg" alt="T-shirt 3" />
+          <h3>Don’t Give Up Afterdark</h3>
+          <p>Rp150.000</p>
+          <button>Tambah ke Keranjang</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Detail Produk -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modal-img" src="" alt="Detail Produk" />
+        <h3 id="modal-title"></h3>
+        <p id="modal-price"></p>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+
+    <!-- Tentang -->
+    <section id="tentang" class="tentang-section" data-aos="fade-up">
+      <div class="container">
+        <h2>Tentang Kami</h2>
+        <p>
+          TeeStore hadir untuk kamu yang ingin tampil kasual tapi tetap keren.
+          Kami menyediakan T-shirt berkualitas tinggi dengan bahan nyaman dan
+          desain kekinian.
+        </p>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="kontak-section" data-aos="fade-up">
+      <div class="container">
+        <h2>Hubungi Kami</h2>
+        <p>
+          Kami siap membantu Anda! Hubungi kami melalui kontak di bawah ini atau
+          kirim pesan langsung dari website.
+        </p>
+
+        <div class="kontak-links">
+          <a
+            href="mailto:support@mramadhanilham19@gmail.com"
+            class="contact-btn email"
+            >📧 Kirim Email</a
+          >
+          <a
+            href="https://www.instagram.com/m.madanilham?igsh=aTV5ZTN5enVtYWM1"
+            target="_blank"
+            class="contact-btn ig"
+            >📸 Instagram</a
+          >
+          <a
+            href="https://wa.me/62895605813166"
+            target="_blank"
+            class="contact-btn wa"
+            >💬 WhatsApp</a
+          >
+        </div>
+
+        <form class="kontak-form">
+          <h3>Kotak Saran</h3>
+          <input type="text" placeholder="Nama Anda" required />
+          <input type="email" placeholder="Alamat Email" required />
+          <textarea
+            placeholder="Tulis pesan Anda di sini..."
+            required
+          ></textarea>
+          <button type="submit">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 TeeStore. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      AOS.init({ duration: 1000 });
+    </script>
+  </body>
+</html>
